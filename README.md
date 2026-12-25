@@ -1,4 +1,4 @@
-# TEXTRA v1.2.0 – Official Release
+# TEXTRA v1.5.0 – Official Release
 
 TEXTRA is your Android gaming assistant, designed to make mobile gaming controls easier and more convenient.
 
